@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T02:49:14.831Z",
+  "generated_at": "2026-11-27T02:57:31.566Z",
   "items": {
     "math:31": {
       "kind": "math",
@@ -2381,6 +2381,17 @@
       "path": "math/0025-kl-divergence",
       "first_solved_at": "2026-11-27T02:51:22.977Z",
       "last_pushed_at": "2026-11-27T02:51:22.977Z"
+    },
+    "math:36": {
+      "kind": "math",
+      "id": "36",
+      "title": "Multivariate Gaussians",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/36",
+      "path": "math/0036-multivariate-gaussians",
+      "first_solved_at": "2026-11-27T02:59:43.727Z",
+      "last_pushed_at": "2026-11-27T02:59:43.727Z"
     }
   }
 }
